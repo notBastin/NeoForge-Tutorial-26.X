@@ -1,0 +1,13 @@
+{
+  "itemGroup.neotutorialmod": "Example Mod Tab",
+  "block.neotutorialmod.example_block": "Example Block",
+  "item.neotutorialmod.example_item": "Example Item",
+
+  "neotutorialmod.configuration.title": "NeoTutorial Mod Configs",
+  "neotutorialmod.configuration.section.neotutorialmod.common.toml": "NeoTutorial Mod Configs",
+  "neotutorialmod.configuration.section.neotutorialmod.common.toml.title": "NeoTutorial Mod Configs",
+  "neotutorialmod.configuration.items": "Item List",
+  "neotutorialmod.configuration.logDirtBlock": "Log Dirt Block",
+  "neotutorialmod.configuration.magicNumberIntroduction": "Magic Number Text",
+  "neotutorialmod.configuration.magicNumber": "Magic Number"
+}
