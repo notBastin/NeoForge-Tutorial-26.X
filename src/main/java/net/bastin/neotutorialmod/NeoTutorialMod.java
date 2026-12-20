@@ -1,5 +1,6 @@
 package net.bastin.neotutorialmod;
 
+import net.bastin.neotutorialmod.block.ModBlocks;
 import net.bastin.neotutorialmod.creativemodetab.ModCreativeModeTabs;
 import net.bastin.neotutorialmod.item.ModItems;
 import org.slf4j.Logger;
@@ -36,6 +37,7 @@ public class NeoTutorialMod {
         ModCreativeModeTabs.register(modEventBus);
 
         ModItems.register(modEventBus);
+        ModBlocks.register(modEventBus);
 
         NeoForge.EVENT_BUS.register(this);
 
