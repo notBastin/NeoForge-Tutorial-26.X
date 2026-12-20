@@ -1,5 +1,6 @@
 package net.bastin.neotutorialmod;
 
+import net.bastin.neotutorialmod.creativemodetab.ModCreativeModeTabs;
 import net.bastin.neotutorialmod.item.ModItems;
 import org.slf4j.Logger;
 
@@ -31,6 +32,8 @@ public class NeoTutorialMod {
     public NeoTutorialMod(IEventBus modEventBus, ModContainer modContainer) {
         // Register the commonSetup method for modloading
         modEventBus.addListener(this::commonSetup);
+
+        ModCreativeModeTabs.register(modEventBus);
 
         ModItems.register(modEventBus);
 

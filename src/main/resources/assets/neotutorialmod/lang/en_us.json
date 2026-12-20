@@ -1,3 +1,9 @@
 {
-  "item.neotutorialmod.bagel": "Bagel"
+  "item.neotutorialmod.bagel": "Bagel",
+
+
+
+
+  "creativetab.neotutorialmod.bagel_items": "Bagel NeoTutorial Items",
+  "creativetab.neotutorialmod.bagel_blocks": "Bagel NeoTutorial Blocks"
 }
