@@ -17,7 +17,7 @@ public class ModBlocks {
             DeferredRegister.createBlocks(NeoTutorialMod.MOD_ID);
 
     public static final DeferredBlock<Block> BAGEL_BLOCK = registerBlock("bagel_block",
-            properties -> new Block(properties.strength(2F)
+            properties -> new Block(properties.strength(1F)
                     .requiresCorrectToolForDrops().sound(BlockSoundSets.GRASS)));
 
 
