@@ -1,6 +1,7 @@
 package net.bastin.neotutorialmod.creativemodetab;
 
 import net.bastin.neotutorialmod.NeoTutorialMod;
+import net.bastin.neotutorialmod.block.ModBlocks;
 import net.bastin.neotutorialmod.item.ModItems;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.network.chat.Component;
@@ -28,9 +29,10 @@ public class ModCreativeModeTabs {
                     }).build());
 
     public static final Supplier<CreativeModeTab> BAGEL_BLOCKS_TAB = CREATIVE_MODE_TABS.register("bagel_blocks_tab",
-            () -> CreativeModeTab.builder().icon(() -> new ItemStack(ModItems.BAGEL.get()))
+            () -> CreativeModeTab.builder().icon(() -> new ItemStack(ModBlocks.BAGEL_BLOCK.get()))
                     .title(Component.translatable("creativetab.neotutorialmod.bagel_blocks"))
                     .displayItems((itemDisplayParameters, output) -> {
+                        output.accept(ModBlocks.BAGEL_BLOCK);
 
 
                     }).build());

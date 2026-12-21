@@ -2,16 +2,11 @@ package net.bastin.neotutorialmod.block;
 
 import net.bastin.neotutorialmod.NeoTutorialMod;
 import net.bastin.neotutorialmod.item.ModItems;
-import net.minecraft.client.resources.sounds.Sound;
-import net.minecraft.server.level.BlockDestructionProgress;
-import net.minecraft.sounds.SoundEvent;
 import net.minecraft.world.item.BlockItem;
 import net.minecraft.world.level.block.Block;
-import net.minecraft.world.level.block.HayBlock;
-import net.minecraft.world.level.block.sounds.BlockSoundCollection;
+import net.minecraft.world.level.block.sounds.BlockSoundSets;
 import net.minecraft.world.level.block.state.BlockBehaviour;
 import net.neoforged.bus.api.IEventBus;
-import net.neoforged.neoforge.common.data.SoundDefinition;
 import net.neoforged.neoforge.registries.DeferredBlock;
 import net.neoforged.neoforge.registries.DeferredRegister;
 
@@ -23,7 +18,7 @@ public class ModBlocks {
 
     public static final DeferredBlock<Block> BAGEL_BLOCK = registerBlock("bagel_block",
             properties -> new Block(properties.strength(2F)
-                    .requiresCorrectToolForDrops().sound()));
+                    .requiresCorrectToolForDrops().sound(BlockSoundSets.GRASS)));
 
 
 
