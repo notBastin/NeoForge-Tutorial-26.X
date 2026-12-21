@@ -18,7 +18,7 @@ public class ModBlocks {
 
     public static final DeferredBlock<Block> BAGEL_BLOCK = registerBlock("bagel_block",
             properties -> new Block(properties.strength(1F)
-                    .requiresCorrectToolForDrops().sound(BlockSoundSets.GRASS)));
+                    .requiresCorrectToolForDrops().noLootTable().sound(BlockSoundSets.GRASS)));
 
 
 
